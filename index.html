@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Para mi amor - 2026 💙</title>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;700&display=swap" rel="stylesheet">
+    <style>
+        body {
+            background-color: #f0faff; /* Celeste pastel suave */
+            font-family: 'Montserrat', sans-serif;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            margin: 0;
+            color: #5a7d9a; /* Azul grisáceo para contraste suave */
+        }
+
+        .container {
+            width: 90%;
+            max-width: 450px;
+            background: white;
+            padding: 30px;
+            border-radius: 30px;
+            box-shadow: 0 10px 25px rgba(0,0,0,0.05);
+            text-align: center;
+        }
+
+        .texto-borde {
+            color: #5a7d9a;
+            font-weight: 700;
+            font-size: 1.6rem;
+            margin-bottom: 20px;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+        }
+
+        p {
+            line-height: 1.6;
+            font-size: 1.1rem;
+        }
+
+        .btn-rojo {
+            background-color: #ff85a2; /* Rosa pastel para que resalte del celeste */
+            color: white;
+            border: none;
+            padding: 15px 45px;
+            font-size: 1.1rem;
+            font-weight: 700;
+            cursor: pointer;
+            border-radius: 50px;
+            transition: 0.3s;
+            box-shadow: 0 4px 15px rgba(255, 133, 162, 0.3);
+        }
+
+        .btn-rojo:hover {
+            transform: translateY(-3px);
+            background-color: #ff6b8e;
+        }
+
+        .paso { display: none; animation: fadeIn 0.8s ease-in-out; }
+        .activo { display: block; }
+
+        @keyframes fadeIn { from { opacity: 0; transform: translateY(10px); } to { opacity: 1; transform: translateY(0); } }
+
+        .flecha {
+            font-size: 2.5rem;
+            cursor: pointer;
+            color: #aed9e0;
+            margin-top: 15px;
+            display: inline-block;
+            animation: bounce 2s infinite;
+        }
+
+        @keyframes bounce {
+            0%, 20%, 50%, 80%, 100% {transform: translateY(0);}
+            40% {transform: translateY(-10px);}
+        }
+
+        .acertijo-box {
+            background: #f0faff;
+            padding: 20px;
+            border-radius: 20px;
+            margin: 20px 0;
+            border: 1px dashed #aed9e0;
+        }
+
+        .inputs-letras {
+            margin: 25px 0;
+            display: flex;
+            justify-content: center;
+            gap: 8px;
+            align-items: center;
+        }
+
+        .input-p {
+            width: 45px;
+            height: 55px;
+            font-size: 1.8rem;
+            text-align: center;
+            text-transform: uppercase;
+            border: 2px solid #aed9e0;
+            border-radius: 10px;
+            background: white;
+            color: #5a7d9a;
+            font-weight: 700;
+        }
+
+        .input-p:focus {
+            outline: none;
+            border-color: #ff85a2;
+        }
+
+        .letra-fija {
+            font-size: 1.8rem;
+            font-weight: 700;
+            color: #5a7d9a;
+            width: 30px;
+        }
+
+        .img-final {
+            width: 100%;
+            max-width: 250px;
+            border: 5px solid #f0faff;
+            border-radius: 20px;
+            margin: 20px 0;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        
+        <div id="paso1" class="paso activo">
+            <div class="texto-borde">✨ Hola mi amor ✨</div>
+            <p>Tengo algo especial para ti... 🎁</p>
+            <button class="btn-rojo" onclick="mostrarPaso2()">PRESIONA AQUÍ 💖</button>
+        </div>
+
+        <div id="paso2" class="paso">
+            <p>Empezar el 2026 a tu lado es mi mayor fortuna. 🍀 Pero este año no quería que estuvieras solo en los momentos difíciles, así que pedí ayuda a un viajero muy especial... 🌎✨</p>
+            <p>Ha cruzado todo el calendario solo para llegar a ti. 🗓️🏃‍♂️</p>
+            <div class="flecha" onclick="mostrarPaso3()">👇</div>
+        </div>
+
+        <div id="paso3" class="paso">
+            <h2 style="font-size: 1.2rem;">Resuelve el acertijo 🧩</h2>
+            <div class="acertijo-box">
+                <p>Vengo de un mundo de blanco y azul, he cruzado el tiempo para estar junto a ti. Mi sombrero oculta mi pelo, pero mi corazón está lleno de curiosidad. 👒💙</p>
+            </div>
+            
+            <div class="inputs-letras">
+                <input type="text" maxlength="1" id="letra1" class="input-p" oninput="validar()">
+                <span class="letra-fija">O</span>
+                <input type="text" maxlength="1" id="letra2" class="input-p" oninput="validar()">
+                <span class="letra-fija">O</span>
+                <input type="text" maxlength="1" id="letra3" class="input-p" oninput="validar()">
+                <span class="letra-fija">O</span>
+            </div>
+            <p style="font-size: 0.85rem; color: #9ab8cf;">(Completa las letras que faltan: _ O _ O _ O)</p>
+        </div>
+
+        <div id="paso4" class="paso">
+            <img src="https://i.postimg.cc/43zyNFbN/61w5fs4Cu-IL-AC-UF350-350-QL80.jpg" alt="Pocoyo" class="img-final">
+            <p>He venido de muy lejos para formar parte de tu historia y asegurarme de que este año siempre tengas a alguien a quien abrazar. 🤗✨</p>
+            <h2 class="texto-borde">TE AMO MUCHO 💙</h2>
+            <p>¡Gracias por estar en mi vida! 🎆</p>
+        </div>
+
+    </div>
+
+    <script>
+        function mostrarPaso2() {
+            document.getElementById('paso1').classList.remove('activo');
+            document.getElementById('paso2').classList.add('activo');
+        }
+
+        function mostrarPaso3() {
+            document.getElementById('paso2').classList.remove('activo');
+            document.getElementById('paso3').classList.add('activo');
+        }
+
+        function validar() {
+            const l1 = document.getElementById('letra1').value.toLowerCase();
+            const l2 = document.getElementById('letra2').value.toLowerCase();
+            const l3 = document.getElementById('letra3').value.toLowerCase();
+            
+            // Salta al siguiente input automáticamente
+            if (l1.length === 1 && document.activeElement.id === 'letra1') document.getElementById('letra2').focus();
+            if (l2.length === 1 && document.activeElement.id === 'letra2') document.getElementById('letra3').focus();
+
+            if (l1 === 'p' && l2 === 'c' && l3 === 'y') {
+                document.getElementById('paso3').classList.remove('activo');
+                document.getElementById('paso4').classList.add('activo');
+            }
+        }
+    </script>
+</body>
+  </html>
